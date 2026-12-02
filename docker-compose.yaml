@@ -53,7 +53,7 @@ services:
 
   minio:
     container_name: minio
-    image: "minio/minio:latest"
+    image: "pgsty/minio:latest"
     command: server /data --console-address ":${AT_SIMULATION_MINIO_CONSOLE_PORT}" --address ":${AT_SIMULATION_MINIO_API_PORT}"
     ports:
       - "${AT_SIMULATION_MINIO_API_PORT}:${AT_SIMULATION_MINIO_API_PORT}"
@@ -98,6 +98,7 @@ services:
       --rabbitmq_password ${AT_USER_API_RABBITMQ_PASSWORD}
       --rabbitmq_vhost ${AT_USER_API_RABBITMQ_VHOST}
       --server_port ${AT_USER_API_SERVER_PORT}
+      --server-host 0.0.0.0
     environment:
       RABBITMQ_SSL: false
     expose:
@@ -433,7 +434,7 @@ services:
       timeout: 5s
       retries: 10
     volumes:
-      - postgres-data:/var/lib/postgresql/data
+      - postgres-data:/var/lib/postgresql
       - ./config/at_postgres:/docker-entrypoint-initdb.d:ro
     command: postgres -c port=${AT_POSTGRES_DB_PORT}
 

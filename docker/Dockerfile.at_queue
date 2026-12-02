@@ -1,6 +1,3 @@
 FROM python:3.12
-RUN apt-get update && apt-get install -y git python3-poetry
-RUN cd / && git clone https://github.com/grigandal625/AT_QUEUE.git
-WORKDIR /AT_QUEUE/
-RUN git checkout master
-RUN poetry config virtualenvs.create false && poetry env use /usr/bin/python3 && poetry lock && poetry install
+RUN apt-get update
+RUN pip install git+https://github.com/grigandal625/AT_QUEUE.git
