@@ -166,7 +166,7 @@ states:
           </div>
           </details>
 
-          <details>
+          <details open>
           <summary>Задания</summary>
           <div style="padding: 15px; padding-top: 0px; border: 1px solid silver; border-radius: 2px;">
           
@@ -256,7 +256,7 @@ states:
           </div>
           </details>
 
-          <details>
+          <details open>
           <summary>Задания</summary>
           <div style="padding: 15px; padding-top: 0px; border: 1px solid silver; border-radius: 2px;">
           
@@ -335,7 +335,7 @@ states:
           </div>
           </details>
 
-          <details>
+          <details open>
           <summary>Задания</summary>
           <div style="padding: 15px; padding-top: 0px; border: 1px solid silver; border-radius: 2px;">
           
@@ -413,7 +413,7 @@ states:
           </div>
           </details>
 
-          <details>
+          <details open>
           <summary>Задания</summary>
           <div style="padding: 15px; padding-top: 0px; border: 1px solid silver; border-radius: 2px;">
           
@@ -493,7 +493,7 @@ states:
           </div>
           </details>
 
-          <details>
+          <details open>
           <summary>Задания</summary>
           <div style="padding: 15px; padding-top: 0px; border: 1px solid silver; border-radius: 2px;">
           
@@ -690,7 +690,7 @@ states:
           </div>
           </details>
 
-          <details>
+          <details open>
           <summary>Задания</summary>
           <div style="padding: 15px; padding-top: 0px; border: 1px solid silver; border-radius: 2px;">
           
@@ -753,7 +753,7 @@ states:
           </div>
           </details>
 
-          <details>
+          <details open>
           <summary>Задания</summary>
           <div style="padding: 15px; padding-top: 0px; border: 1px solid silver; border-radius: 2px;">
           
@@ -806,7 +806,7 @@ states:
           </div>
           </details>
 
-          <details>
+          <details open>
           <summary>Задания</summary>
           <div style="padding: 15px; padding-top: 0px; border: 1px solid silver; border-radius: 2px;">
           
@@ -873,7 +873,7 @@ states:
           </div>
           </details>
 
-          <details>
+          <details open>
           <summary>Задания</summary>
           <div style="padding: 15px; padding-top: 0px; border: 1px solid silver; border-radius: 2px;">
           
@@ -928,7 +928,7 @@ states:
           </div>
           </details>
 
-          <details>
+          <details open>
           <summary>Задания</summary>
           <div style="padding: 15px; padding-top: 0px; border: 1px solid silver; border-radius: 2px;">
           
